@@ -12,7 +12,6 @@
   <img src="https://img.shields.io/badge/3%2B_Years-Data_Engineering-1F4E79?style=flat-square"/>
   <img src="https://img.shields.io/badge/Multi--Client-BI_Consulting-C9A227?style=flat-square"/>
   <img src="https://img.shields.io/badge/Kimball-Dimensional_Modeling-2E7D32?style=flat-square"/>
-  <img src="https://komarev.com/ghpvc/?username=AleeRehan&style=flat-square&color=blue&label=Profile+Views"/>
 </p>
 
 ---
