@@ -18,7 +18,7 @@
 
 ## 🧑‍💻 About Me
 
-Data Engineer with **2+ years** designing and delivering ETL/ELT pipelines, dimensional data warehouses, and BI platforms across MongoDB, SQL Server, PostgreSQL, and MySQL. I've spent much of that time in a **consulting-services environment** — gathering client and stakeholder requirements and translating them into scalable ingestion, integration, and reporting solutions. Hands-on across **AWS, Azure, and GCP**, with a strong SQL and NoSQL foundation and a record of turning messy operational data into insight senior management can actually use.
+Data Engineer with **2.5+ years** designing and delivering ETL/ELT pipelines, dimensional data warehouses, and BI platforms across MongoDB, SQL Server, PostgreSQL, and MySQL. I've spent much of that time in a **consulting-services environment** — gathering client and stakeholder requirements and translating them into scalable ingestion, integration, and reporting solutions. Hands-on across **AWS, Azure, and GCP**, with a strong SQL and NoSQL foundation and a record of turning messy operational data into insight senior management can actually use.
 
 | Highlight | Detail |
 |-----------|--------|
